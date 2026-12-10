@@ -10,8 +10,6 @@ This project is exploring the use of object detection (Faster R-CNN) and semanti
 
 I also included a presentation that includes background information and more details of the project.
 
-# Directory structure (TODO)
-
 # How to run the code?
 1. Create the environment
 ```
